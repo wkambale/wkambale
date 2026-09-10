@@ -1,5 +1,7 @@
 # 👋 Hey, I'm Wes...
 
+![](https://komarev.com/ghpvc/?username=wkambale)
+
 **Machine Learning Engineer | AI Community Leader | Technical Educator**
 
 I'm a Machine Learning Engineer passionate about building production-ready ML systems for the African market.
