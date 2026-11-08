@@ -2,11 +2,12 @@
 
 ![](https://komarev.com/ghpvc/?username=wkambale&abbreviated=true)
 
-**Machine Learning Engineer | AI Community Leader | Technical Educator**
+**Machine Learning Engineer | AI Researcher | Google Developer Expert in AI**
 
-I'm a Machine Learning Engineer passionate about building production-ready ML systems for the African market.
+I'm a Machine Learning Engineer and AI researcher focused on building and deploying machine learning systems, with a growing focus on LLMs, low-resource African languages, and applied AI.
 
-With experience in TensorFlow, Keras, and Python-based workflows, I help teams bridge the gap between machine learning research and real-world deployment—especially on resource-constrained devices.
+I work across Python, PyTorch, JAX, and modern ML infrastructure, bridging research and production.
 
-I'm also a [Google Developer Expert in AI](https://g.dev/kambale). I regularly speak at tech conferences including PyCon Africa, DevFest Kampala, DevFest Nairobi, and also write technical articles on AI/ML 👉 [kambale.dev](https://kambale.dev). 
+I'm a [Google Developer Expert in AI](https://g.dev/kambale), Team Lead at [AI for Uganda](https://aiforuganda.org), and an active contributor to Africa's AI ecosystem through research, technical education, mentorship, and community building.
 
+I also speak at developer conferences and write about AI and machine learning at [kambale.dev](https://kambale.dev).
