@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Wes...
 
-![](https://komarev.com/ghpvc/?username=wkambale&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=wkambale)
 
 **Machine Learning Engineer | AI Researcher | Google Developer Expert in AI**
 
